@@ -1,6 +1,6 @@
 ---
 name: ai-video-series-production
-description: Produce a multi-episode AI-generated video series in quota-aware batches, with character consistency, dialogue and subtitle checks, and each finished episode delivered for review. Use when planning, generating, reviewing or troubleshooting AI video episodes, segments, hooks, reference images or generation quotas.
+description: "Produce a multi-episode AI-generated video series in quota-aware batches, with character consistency, dialogue and subtitle checks, and each finished episode delivered for review. Use when planning, generating, reviewing or troubleshooting AI video episodes, segments, hooks, reference images or generation quotas."
 ---
 
 # AI Video Series Production
