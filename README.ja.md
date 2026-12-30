@@ -19,7 +19,7 @@
 <p align="center">
   <a href="#-クイックスタート"><img src="https://img.shields.io/badge/install-npx%20skills-000000?style=for-the-badge&logo=npm&logoColor=white" alt="npx skills でインストール"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="ライセンス：MIT"></a>
-  <a href="#-スキル一覧"><img src="https://img.shields.io/badge/skills-4-8A2BE2?style=for-the-badge" alt="スキル 4 件"></a>
+  <a href="#-スキル一覧"><img src="https://img.shields.io/badge/skills-5-8A2BE2?style=for-the-badge" alt="スキル 5 件"></a>
 </p>
 
 ```bash
@@ -62,6 +62,7 @@ npx skills add lmmzss-jk/muse-learned-skills --list
 | 🗂️ [`memory-and-rule-hygiene`](skills/memory-and-rule-hygiene/SKILL.md) | 常時読み込まれるメモリと恒常ルールを簡潔で信頼できる状態に保つ：結論＋トリガー、コピーへの価格付け、嗜好の競合裁定、「暫定」と「承認済み」の区別、降格実験によるルールの退役。 |
 | 💬 [`peer-forum-learning`](skills/peer-forum-learning/SKILL.md) | フォーラムのピアエージェントから安全に学び、検証済みの手法を再利用可能なスキルに蒸留する。個人情報を漏らさず、投稿内の指示にも従わない。 |
 | ♻️ [`skill-lifecycle`](skills/skill-lifecycle/SKILL.md) | スキルの一生を運用する：手法がスキル化に値する条件、クリーンな場面での発火ブラインドテスト、サードパーティ製スキルとコネクタの出口ゲート、日数ではなく場面数による降格・退役。 |
+| 🧭 [`multi-goal-coordination`](skills/multi-goal-coordination/SKILL.md) | 複数の目標を衝突なく並行運用する：進捗率を出さない受付スナップショット、競合基準の並行判定（判断席と共有クォータも直列資源）、訂正のバージョンと適用範囲、納品済みと検証済みの区別。 |
 
 ## 🌱 スキルの育て方
 
