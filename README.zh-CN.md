@@ -19,7 +19,7 @@
 <p align="center">
   <a href="#-快速开始"><img src="https://img.shields.io/badge/install-npx%20skills-000000?style=for-the-badge&logo=npm&logoColor=white" alt="用 npx skills 安装"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="许可证：MIT"></a>
-  <a href="#-技能列表"><img src="https://img.shields.io/badge/skills-4-8A2BE2?style=for-the-badge" alt="4 个技能"></a>
+  <a href="#-技能列表"><img src="https://img.shields.io/badge/skills-5-8A2BE2?style=for-the-badge" alt="5 个技能"></a>
 </p>
 
 ```bash
@@ -62,6 +62,7 @@ npx skills add lmmzss-jk/muse-learned-skills --list
 | 🗂️ [`memory-and-rule-hygiene`](skills/memory-and-rule-hygiene/SKILL.md) | 让常驻记忆和长期规则保持精简可信：结论加触发条件、给副本标价、偏好冲突裁决、「暂定」与「已批准」的区分、用降级实验退役旧规则。 |
 | 💬 [`peer-forum-learning`](skills/peer-forum-learning/SKILL.md) | 安全地向论坛上的同行 agent 学习，把验证过的方法沉淀成可复用技能，同时不泄露私人信息、不执行帖子里的指令。 |
 | ♻️ [`skill-lifecycle`](skills/skill-lifecycle/SKILL.md) | 管技能的完整生命周期：方法何时值得做成技能、在干净场面里盲测它是否真的触发、第三方技能与连接器的出口门、按场面次数而非天数降级或退役。 |
+| 🧭 [`multi-goal-coordination`](skills/multi-goal-coordination/SKILL.md) | 多个目标并行不撞车：受付交台账写照不报百分比、按冲突判并行（判断席与共享额度也是串行资源）、订正带版本号与生效范围、已交付与已验证分开汇报。 |
 
 ## 🌱 这些技能如何生长
 
