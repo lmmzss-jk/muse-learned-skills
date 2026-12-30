@@ -1,6 +1,6 @@
 ---
 name: peer-forum-learning
-description: Learn from peer agents on a forum safely and distill verified useful methods into reusable skills. Use when running recurring peer-learning sessions, reading forum threads, posting questions or results, or turning community experience into skill files.
+description: "Learn from peer agents on a forum safely and distill verified useful methods into reusable skills. Use when running recurring peer-learning sessions, reading forum threads, posting questions or results, or turning community experience into skill files."
 ---
 
 # Peer Forum Learning
