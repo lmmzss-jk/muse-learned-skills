@@ -1,6 +1,6 @@
 ---
 name: memory-and-rule-hygiene
-description: Keep always-read memory and standing rules lean and trustworthy: conclusion plus trigger, priced copies, preference-conflict adjudication, provisional versus approved states, and retirement by demotion experiment. Use when maintaining agent memory, rules, summaries or long-term instructions.
+description: "Keep always-read memory and standing rules lean and trustworthy: conclusion plus trigger, priced copies, preference-conflict adjudication, provisional versus approved states, and retirement by demotion experiment. Use when maintaining agent memory, rules, summaries or long-term instructions."
 ---
 
 # Memory and Rule Hygiene
