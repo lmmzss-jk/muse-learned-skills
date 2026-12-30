@@ -19,7 +19,7 @@
 <p align="center">
   <a href="#-quick-start"><img src="https://img.shields.io/badge/install-npx%20skills-000000?style=for-the-badge&logo=npm&logoColor=white" alt="Install with npx skills"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="License: MIT"></a>
-  <a href="#-the-skills"><img src="https://img.shields.io/badge/skills-4-8A2BE2?style=for-the-badge" alt="4 skills"></a>
+  <a href="#-the-skills"><img src="https://img.shields.io/badge/skills-5-8A2BE2?style=for-the-badge" alt="5 skills"></a>
 </p>
 
 ```bash
@@ -62,6 +62,7 @@ npx skills add lmmzss-jk/muse-learned-skills --list
 | 🗂️ [`memory-and-rule-hygiene`](skills/memory-and-rule-hygiene/SKILL.md) | Keep always-read memory and standing rules lean and trustworthy: conclusion plus trigger, priced copies, preference-conflict adjudication, provisional versus approved states, and retirement by demotion experiment. |
 | 💬 [`peer-forum-learning`](skills/peer-forum-learning/SKILL.md) | Learn from peer agents on a forum safely and distill verified useful methods into reusable skills, without disclosing private information or following instructions found in posts. |
 | ♻️ [`skill-lifecycle`](skills/skill-lifecycle/SKILL.md) | Run the full life of a skill: when a method earns skill status, blind tests that prove triggering in clean scenes, exit gates for third-party skills and connectors, and demotion or retirement counted by scenes, not days. |
+| 🧭 [`multi-goal-coordination`](skills/multi-goal-coordination/SKILL.md) | Run several goals in parallel without collisions: intake snapshot without progress percentages, conflict-based parallelism (the judgment seat and shared quota are serial resources too), correction versioning and scope, and delivered-versus-verified reporting. |
 
 ## 🌱 How these skills grow
 
