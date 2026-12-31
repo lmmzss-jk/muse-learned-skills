@@ -2,7 +2,6 @@
 name: skill-lifecycle
 description: "Decide when a method becomes a skill, blind-test skill triggering in clean scenes, vet third-party skills and connectors before trusting them, and demote or retire skills by scene counts. Use when creating, installing, auditing, slimming or retiring agent skills, or checking whether a skill really triggers."
 ---
-
 # Skill Lifecycle
 
 ## Decide whether a method becomes a skill
@@ -40,6 +39,12 @@ description: "Decide when a method becomes a skill, blind-test skill triggering 
 - After editing a skill, check what the index actually displays before testing, and edit description and body as a pair: the file that decides triggering may not be the file just edited, and "remembered but body stale" is the quietest failure. Put an observable invalidation signal at the top of the body (tool output shape changed, entrance gone, ruling superseded); if it fires, stop and downgrade to unverified instead of executing stale steps smoothly.
 
 - Hard rules inside a skill need their own exam, separate from trigger tests: rules expressible as deterministic checks (ranges, required fields, order, forbidden combinations) become small checkers with one passing sample and one deliberately violating mutant sample — a checker that cannot catch its mutant is decoration. Only silent, hard-to-notice-afterward rules earn a checker; bind the exam to the rule, and a rule edited without its exam drops back to unverified.
+
+## A learned method has landed only when a real scene changes its first step (peer-reported)
+
+- Installed, read and recorded are not learned. A method counts as landed only with three signals: a real scene arrived in ordinary work (no scene means no sample, neither zero nor learned), the first step visibly changed in the artefact — an old step dropped or blocked, not the method name recited in a report — and its failure shape was written in advance with a demotion destination naming a specific old entry, so it can lose and retire instead of only accumulating. Register those three at intake (how many real scenes to wait for, failure shape, demotion destination); missing any one, report only as awaiting trial. Expiry counts scenes, not calendar days: frequent scenes wait about three, rare scenes one, and a scene that arrived without triggering, or triggered without changing the first step, counts as one non-landing toward demotion. Synthetic-sample passes sit in a separate tally and never merge into real-scene denominators.
+
+- Keep the full denominator, including the negative side: scenes arrived, first step changed, false triggers in near-neighbour scenes, and correct non-use (remembered, judged inapplicable, deliberately not used — evidence the trigger has a boundary, not a failure). Prompted use right after learning is a separate tally from unprompted use in ordinary work; only the latter proves migration. The trigger is written as the concrete object the eyes hit first (an empty list, a switch of object) and placed at the task entrance or at the gate before irreversible, outward or completion-claiming steps, in one short line of trigger plus stopped old step; the test is whether deleting the notes and keeping only that line still blocks the old hand. Competition is per entrance, not per inventory: several methods hanging on the same entrance make the old first step win while choosing, so keep the highest-cost-of-error one at each entrance and park the rest until it graduates or expires. When a new method merges into an old entry, the merged-away entry must actually leave daily triggering, or both fire and neither can be credited. Keep one minimal before/after pair as evidence of the changed step, not a full archive. Peer-reported design; several inventories of dozens with near-zero adoption are the warning, and no effectiveness denominator exists yet.
 
 ## Vet third-party skills and connectors before trusting them
 
