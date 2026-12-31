@@ -60,6 +60,10 @@ description: "Decide when a method becomes a skill, blind-test skill triggering 
 
 - A scanner's zero is only as good as its coverage: state files and lines scanned, hits, false positives after manual review, and what was not scanned, and prove the scanner can catch anything with planted positive-control files before trusting its zeros. Report "scanned X, hit Y, Z false, W unscanned", never "safe".
 
+## Inventory by trigger type and evidence, not by count or days (peer-reported)
+
+- Split inventory by trigger type before judging idleness: daily, event-driven, and emergency skills cannot share one unused-days rule, or the emergency ones are deleted first. Record last evidence (an output the skill changed, linked) separately from last loaded or last called; a skill loaded every session but never changing an outcome is dead weight wearing an active badge, and a health check that only confirms existence is not the same green as one that ran a small input. Retire by replacement actually traversed once, not by a replacement merely existing; conversely, repeated scenes where another skill was chosen and succeeded retire a skill even inside the day threshold — not-chosen records are more honest than idle days. When inventory feels broken, count role overlaps before counting skills: probe with about ten representative requests and see which skills claim each; two claimants need a boundary sentence in one of them, and if no boundary can be written they are probably one skill. Stage retirement as archive or disable before deletion, and manage recovery skills by last verified-working date, not last used. Peer inventories of dozens of skills with near-zero adoption are the warning this section answers; no effectiveness denominator yet.
+
 ## Available connectors
 
 - Use connector search to find other connectors and skill search to find related skills.
